@@ -1,0 +1,11 @@
+2026-03-01|85000|Salary|Income|March salary
+2026-03-01|12000|Investment|Income|Dividend
+2026-03-02|2500|Food|Expense|Groceries
+2026-03-02|1800|Transport|Expense|Fuel
+2026-03-02|4500|Bills|Expense|Internet bill
+2026-03-03|3200|Shopping|Expense|Household items
+2026-03-03|1500|Entertainment|Expense|Movie tickets
+2026-02-24|2800|Food|Expense|Dinner
+2026-02-20|10000|Freelance|Income|Project payout
+2026-03-03|600000|Bills|Expense|i must have to pay bill
+2026-03-03|10000000|Gift|Income|This gave me from my ALLAH 
